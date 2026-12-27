@@ -177,7 +177,7 @@ node tests/visual_regression.js <資料夾> && python3 tests/compare_shots.py te
 
 ## 10. Commit
 
-- 作者是使用者本人（Guo-Geng Lo，GitHub noreply信箱），不加Co-Authored-By或AI署名。
+- 作者是使用者本人（guogeng-lo，GitHub noreply信箱），不加Co-Authored-By或AI署名。
 - `check_wiki.py`錯誤是0才能commit。看程式自己的結束代碼（0才算通過），不能接`| tail`之類只看最後幾行，管線會蓋掉結束代碼。
 - 一次commit只做一件事，訊息寫做了什麼。
 - 不強制推送。改歷史一定要先問使用者。
